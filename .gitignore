@@ -1,0 +1,12 @@
+# 屏蔽全部法律法条JSON数据集
+data/data_json/
+# 换行符配置（消除LF/CRLF警告，可选）
+*.md text eol=lf
+# 通用缓存、环境、模型文件
+__pycache__/
+venv/
+*.ckpt
+*.bin
+logs/
+data/
+Thumbs.db

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "question": "离婚时孩子的抚养权怎么判定？",
+    "category": "婚姻家庭",
+    "difficulty": "easy",
+    "note": "基础问题，考察法条理解"
+  },
+  {
+    "id": 2,
+    "question": "什么情况下可以要求精神损害赔偿？",
+    "category": "侵权责任",
+    "difficulty": "medium",
+    "note": "考察多种情形"
+  },
+  {
+    "id": 3,
+    "question": "民间借贷逾期不还怎么处理？",
+    "category": "合同纠纷",
+    "difficulty": "medium",
+    "note": "考察综合分析"
+  },
+  {
+    "id": 4,
+    "question": "买房签合同有哪些注意事项？",
+    "category": "房产纠纷",
+    "difficulty": "hard",
+    "note": "复杂问题，需要多方面考虑"
+  },
+  {
+    "id": 5,
+    "question": "劳动仲裁需要准备什么材料？",
+    "category": "劳动纠纷",
+    "difficulty": "easy",
+    "note": "程序性问题"
+  }
+]
